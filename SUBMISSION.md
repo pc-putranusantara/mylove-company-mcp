@@ -1,7 +1,7 @@
 # Muse Connector Platform — Submission Pack (MYLOVE COMPANY)
 
-> **Do not submit yet.** Status 28 November 2026: Phase 1 (documentation)
-> is in progress. The public endpoint (Phase 2) is not live, and the fields
+> **Do not submit yet.** Status 28 November 2026: Phase 1 PASS — LOCKED.
+> The public endpoint (Phase 2) is not live, and the fields
 > marked TBD below are not yet decided. Submission needs a person with a work
 > email — an AI agent cannot submit the form.
 
@@ -48,8 +48,8 @@ Muse Connector Terms.
 - [ ] `ping` works with a reviewer token; without a token returns `401`
 - [ ] `submit_task` is blocked on the public endpoint (evals §7)
 - [ ] `get_task_status` returns only `task_id`, `status`, `updated_at` (evals §5)
-- [ ] GitHub Pages live at the documentation URL above
-- [ ] Privacy and terms URLs resolve
+- [x] GitHub Pages live at the documentation URL above
+- [x] Privacy and terms URLs resolve
 - [ ] Icon 512x512 ready
 - [ ] Work email, support contact, and product website decided
 - [ ] One reviewer token prepared (issued manually, revocable)
