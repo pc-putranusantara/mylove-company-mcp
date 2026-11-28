@@ -26,7 +26,7 @@ Task creation (`submit_task`) exists only on the internal server and is **blocke
 - Terms of service: [TERMS.md](TERMS.md)
 - Muse submission pack: [SUBMISSION.md](SUBMISSION.md)
 
-Planned documentation site (GitHub Pages, after activation):
+Documentation site (GitHub Pages, live):
 
 `https://pc-putranusantara.github.io/mylove-company-mcp/`
 

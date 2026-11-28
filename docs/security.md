@@ -50,7 +50,7 @@ No inbound port is opened on the internal server.
   look up the status and is recorded in the gateway log with the result status.
 - No name, email, file, photo, payment detail, or location is sent to or
   stored by the public connector.
-- See [PRIVACY.md](../PRIVACY.md).
+- See [Privacy policy](privacy.md).
 
 ## What this connector never does
 

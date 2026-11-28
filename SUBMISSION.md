@@ -22,8 +22,8 @@ requirements with end-to-end testing.
 | Your name | TBD — person submitting |
 | Work email | TBD — a work email is required to sign in to the form |
 | Support email or URL | TBD |
-| Privacy policy URL | TBD — will be the GitHub Pages URL for `PRIVACY.md` after Pages is active |
-| Terms of service URL | TBD — will be the GitHub Pages URL for `TERMS.md` after Pages is active |
+| Privacy policy URL | `https://pc-putranusantara.github.io/mylove-company-mcp/privacy.html` |
+| Terms of service URL | `https://pc-putranusantara.github.io/mylove-company-mcp/terms.html` |
 
 ## Step 2 — Technical specs
 

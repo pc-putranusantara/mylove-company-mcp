@@ -21,9 +21,9 @@ It does **not** create videos, queue renders, or execute tasks from the public i
 - [Access and authentication](access.md)
 - [Security](security.md)
 - [Tests for reviewers](evals.md)
-- [Privacy policy](../PRIVACY.md)
-- [Terms of service](../TERMS.md)
-- [Muse submission pack](../SUBMISSION.md)
+- [Privacy policy](privacy.md)
+- [Terms of service](terms.md)
+- [Muse submission pack](submission.md)
 
 ## At a glance
 
