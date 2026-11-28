@@ -1,0 +1,9 @@
+# Never commit secrets. This repo is documentation only.
+.token
+*.token
+.env
+*.pem
+*.key
+jobs/
+work/
+node_modules/
